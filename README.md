@@ -7,8 +7,6 @@ análisis de IOCs, OSINT y tráfico de red — no solo teoría, sino casos que
 resuelvo y documento yo mismo. A mediano plazo, apunto a especializarme en
 **Cyber Threat Intelligence**.
 
-🎯 Actualmente buscando mi primera oportunidad como SOC Analyst en Argentina.
-
 ### 📂 Proyectos
 
 - **[IOC Enrichment Tool](https://github.com/FabriRondo/ioc-enrichment-tool)** — Herramienta en Python que enriquece indicadores de compromiso (IPs, hashes, dominios) consultando VirusTotal y AlienVault OTX. Detección automática de tipo de IOC y logging estructurado en JSON.
